@@ -1,4 +1,4 @@
-{% set version = "0.5.15" %}
+{% set version = "0.5.16" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/anemoi-utils/anemoi_utils-{{ version }}.tar.gz
-  sha256: a64f96981fb5504ff3dc88087aef9ee8826fef42903f0a8ee05793187e47b976
+  sha256: f067c50af2aff5759a3e4c264f2f08312453975572a2154526a689a2918a6d04
 
 build:
   entry_points:
